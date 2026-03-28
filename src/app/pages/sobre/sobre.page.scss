@@ -1,0 +1,23 @@
+ion-content {
+  --background: linear-gradient(135deg, #5b76ec, #93cf22);
+}
+
+.cartao {
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+p {
+  color: #555;
+  line-height: 1.5;
+}

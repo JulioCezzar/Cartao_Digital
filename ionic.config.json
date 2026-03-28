@@ -1,0 +1,7 @@
+{
+  "name": "cartao",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
